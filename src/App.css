@@ -1,0 +1,65 @@
+body{
+    background-color: black;
+}
+.ToDoList{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    margin-top: 100px;
+}
+h1{
+    font-size: 4rem;
+    color: white;
+}
+button{
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: beige;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5 ease;
+    
+}
+.add-button{
+    background-color: goldenrod;
+}
+
+.del-button{
+    background-color: red;
+}
+.up-button{
+    background-color: rgb(55, 221, 55);
+}
+.down-button{
+    background-color: rgb(55, 221, 55);
+}
+
+.input-task{
+    font-size: 1.6rem;
+    padding: 10px;
+    border: 2px solid rgb(102, 94, 94);
+    border-radius: 5px;
+    color: rgba(0, 0, 0, 0.919);
+}
+ol{
+    padding: 0;
+    list-style: none;
+}
+li{
+    font-size: 2rem;
+    padding: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border: 3px solid rgb(102, 94, 94);
+    background-color: rgba(255, 255, 255, 0.671);
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex :1 ;
+}
+.del-button , .up-button ,.down-button{
+    padding: 8px ,12px;
+    font-size: 1.4rem;
+    margin-left: 10px;
+}
